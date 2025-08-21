@@ -6,10 +6,17 @@ description = "Fast network scanner for device discovery and service enumeration
 authors = ["Keira Hopkins <open-source@keirahopkins.co.uk"]
 license = "Apache-2.0"
 repository = "https://github.com/NotKeira/lansweep"
+homepage = "https://github.com/NotKeira/lansweep"
+documentation = "https://docs.rs/lansweep"
+readme = "README.md"
 keywords = ["network", "scanner", "discovery", "ports", "security"]
 categories = ["command-line-utilities", "network-programming"]
 
 [dependencies]
+anyhow = "1.0.99"
+clap = { version = "4.5.45", features = ["derive"] }
+serde = { version = "1.0.219", features = ["derive"] }
+tokio = { version = "1.47.1", features = ["full"] }
 
 
 [[bin]]
